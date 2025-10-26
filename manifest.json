@@ -1,0 +1,10 @@
+{
+  "id": "ObsidianLabels",
+  "name": "ObsidianLabels",
+  "version": "0.1.0",
+  "minAppVersion": "1.2.0",
+  "description": "Markdown の段落にレベル別装飾を付与するプラグイン",
+  "author": "Your Name",
+  "authorUrl": "https://yourwebsite.com",
+  "isDesktopOnly": false
+}

@@ -1,0 +1,33 @@
+
+/* 共通 */
+
+span.obsidian-label{
+	padding: 0.2em 0.5em;
+	font-weight: bold;
+	margin-bottom: 0.5em;
+	display: inline-block;
+	border-radius:0.4em;
+}
+
+
+/* 注意系 */
+span.level-1 { background-color: yellow; color: black;  }
+span.level-2 { background-color: orange; color: black;}
+span.level-3 { background-color: red; color: white;}
+span.level-4 { background-color: purple; color: white;}
+span.level-5 { background-color: black; color: white;}
+
+/* 参照系 */
+span.ref-1 { background-color: #a9cdd9; color: black;}
+span.ref-2 { background-color: #a9cf9c; color: black;}
+span.ref-3 { background-color: #f0b38b; color: black;}
+span.ref-4 { background-color: #f4a19a; color: black;}
+span.ref-5 { background-color: #e4a4f4; color: black;}
+
+
+/* 進行度系 */
+span.task-1 { background-color: #00ff00; color: black; }
+span.task-2 { background-color: #00ffff; color: black;}
+span.task-3 { background-color: #ff0000; color: white;}
+span.task-4 { background-color: #ffff00; color: black; }
+span.task-5 { background-color: #dddddd; color: black; }
