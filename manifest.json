@@ -1,7 +1,7 @@
 {
-  "id": "ObsidianLabels",
-  "name": "ObsidianLabels",
-  "version": "0.1.0",
+  "id": "obsidian-labels",
+  "name": "obsidian-labels",
+  "version": "1.2.1",
   "minAppVersion": "1.9.14",
   "description": "A plugin that adds level-based decoration to Markdown paragraphs",
   "author": "KIC",
